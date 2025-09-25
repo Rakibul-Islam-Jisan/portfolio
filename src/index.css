@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Antonio:wght@100..700&display=swap');
+@import "tailwindcss";
+
+body{
+  font-family: "Antonio", sans-serif;
+}
+
+@font-face {
+  font-family: 'Ciguatera';
+  src: url('/public/font/ciguatera.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Agile';
+  src: url('/public/font/agile.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+body{
+    background: #ecf0f3;
+}
