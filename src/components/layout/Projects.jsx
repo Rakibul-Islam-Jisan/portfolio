@@ -4,36 +4,104 @@ import Container from '../Container'
 import IconBox from '../IconBox'
 import { MdArrowOutward } from "react-icons/md";
 import { HiOutlineCodeBracket } from "react-icons/hi2";
-
+import projectOne from "../../assets/projectOne.jpeg"
+import projectTwo from "../../assets/projectTwo.jpeg"
+import projectThree from "../../assets/projectThree.jpeg"
+import Button from '../Button';
+import { FaArrowUpRightFromSquare } from "react-icons/fa6";
+import { FaGithub } from "react-icons/fa";
 
 const Projects = () => {
   return (
-    <div className='bg-[#1E1F22] sticky top-0 z-40 h-screen'>
-    <div className='w-full h-0.5 bg-orange-700 absolute top-0 left-0'></div>
-        <h2 className='text-center font-black pb-7 pt-20 text-orange-600 text-[35px]'>My Projects</h2>
+    <div id='project' className='bg-[#EBECF0]   z-40 py-20'>
+   
+        <h2 className='text-center font-black pb-4 pt-15 text-orange-600 text-[35px]'>My Projects</h2>
+
         <Container>
-          <Flex className={"justify-between pt-28"}>
-            <div className='w-[23%] relative group shadow-[6px_6px_10px_#1A1A1A,-6px_-6px_10px_#2A2A2A] h-[250px] border-b-2 overflow-hidden border-dotted border-b-orange-600 border-l-orange-600'>
-              <div className='w-full h-1/2 bg-orange-600 group-hover:bottom-0 duration-500 ease-in-out absolute -bottom-[50%]'>
-                <Flex className={"justify-center pt-4 gap-x-4"}>
-                  <div className='w-[60px] flex justify-center items-center h-[60px] rounded-full bg-[#1A1A1A]'>
-                    <MdArrowOutward className='text-orange-700 text-2xl' />
-                  </div>
-                  <div className='w-[60px] flex justify-center items-center h-[60px] rounded-full bg-[#1A1A1A]'>
-                    <HiOutlineCodeBracket className='text-orange-700 text-2xl font-bold' />
-                  </div>
-                </Flex>
+
+          <Flex className={"gap-x-6 justify-center my-10"}>
+            <div className='py-1.5 px-3.5 rounded-2xl  shadow-[2px_2px_5px_#BABECC,-5px_-5px_10px_#FFF] active:bg-purple-900 active:text-white'>Landing Page</div>
+            <div className='py-1.5 px-3.5 rounded-2xl  shadow-[2px_2px_5px_#BABECC,-5px_-5px_10px_#FFF] active:bg-purple-900 active:text-white'>E-commerce</div>
+            <div className='py-1.5 px-3.5 rounded-2xl  shadow-[2px_2px_5px_#BABECC,-5px_-5px_10px_#FFF] active:bg-purple-900 active:text-white'>Portfolio</div>
+            <div className='py-1.5 px-3.5 rounded-2xl shadow-[2px_2px_5px_#BABECC,-5px_-5px_10px_#FFF] active:bg-purple-900 active:text-white'>Responsive</div>
+          </Flex>
+
+
+          <Flex className={"justify-between"}>
+            <div className='w-[30%] h-[520px] rounded-2xl shadow-[inset_2px_2px_5px_#BABECC,inset_-5px_-5px_10px_#FFF]'>
+              <div className='w-full h-[210px] flex justify-center items-center overflow-hidden rounded-2xl  shadow-[inset_2px_2px_5px_#BABECC,inset_-5px_-5px_10px_#FFF]'>
+                <img className='w-[95%] h-[95%] rounded-2xl ' src={projectOne}></img>
+              </div>
+              <div className=' '>
+                  <Flex className={"gap-x-2 gap-y-3 flex-wrap justify-center pt-4 " }>
+                    <div className='py-1.5 px-3.5 rounded-2xl  shadow-[inset_2px_2px_5px_#BABECC,inset_-5px_-5px_10px_#FFF]'>React JS</div>
+                    <div className='py-1.5 px-3.5 rounded-2xl  shadow-[inset_2px_2px_5px_#BABECC,inset_-5px_-5px_10px_#FFF]'>Tailwind CSS</div>
+                    <div className='py-1.5 px-3.5 rounded-2xl  shadow-[inset_2px_2px_5px_#BABECC,inset_-5px_-5px_10px_#FFF]'>GSAP</div>
+                    <div className='py-1.5 px-3.5 rounded-2xl  shadow-[inset_2px_2px_5px_#BABECC,inset_-5px_-5px_10px_#FFF]'>Locomotive JS</div>
+                  </Flex>
+                  <h2 className='text-center pt-4.5 pb-2.5 text-[19px] font-bold'>Ochi - Landing Page</h2>
+                  <p className='w-[85%] mx-auto text-center'>"A beautifull Website called Ochi , full responsive and animated website with smooth scrolling effects"</p>
+                  <Flex className={"gap-x-6 justify-center"}>
+                    <div className='w-[60px] h-[60px]  flex justify-center items-center group shadow-[2px_2px_5px_#BABECC,-5px_-5px_10px_#FFF] rounded-full'>
+                      <FaArrowUpRightFromSquare className='group-hover:text-orange-700 duration-500 linear' />
+                    </div>
+                    <div className='w-[60px] h-[60px] flex justify-center items-center group  shadow-[2px_2px_5px_#BABECC,-5px_-5px_10px_#FFF] rounded-full'>
+                      <FaGithub className='group-hover:text-orange-700 duration-500 linear'/>
+                    </div>
+                  </Flex>
               </div>
             </div>
-            <div className='w-[23%] relative group shadow-[6px_6px_10px_#1A1A1A,-6px_-6px_10px_#2A2A2A] h-[250px] border-b-2 overflow-hidden border-dotted border-b-orange-600 border-l-orange-600'>
-              <div className='w-full h-1/2 bg-orange-600 group-hover:bottom-0 duration-500 ease-in-out absolute -bottom-[50%]'></div>
+            <div className='w-[30%] h-[520px] rounded-2xl  shadow-[inset_2px_2px_5px_#BABECC,inset_-5px_-5px_10px_#FFF]'>
+              <div className='w-full h-[210px] flex justify-center items-center overflow-hidden rounded-2xl   shadow-[inset_2px_2px_5px_#BABECC,inset_-5px_-5px_10px_#FFF]'>
+                <img className='w-[95%] h-[95%] rounded-2xl ' src={projectTwo}></img>
+              </div>
+              <div className=' '>
+                  <Flex className={"gap-x-2 gap-y-3 flex-wrap justify-center pt-4 " }>
+                    <div className='py-1.5 px-3.5 rounded-2xl  shadow-[inset_2px_2px_5px_#BABECC,inset_-5px_-5px_10px_#FFF]'>React JS</div>
+                    <div className='py-1.5 px-3.5 rounded-2xl  shadow-[inset_2px_2px_5px_#BABECC,inset_-5px_-5px_10px_#FFF]'>Tailwind CSS</div>
+                    <div className='py-1.5 px-3.5 rounded-2xl  shadow-[inset_2px_2px_5px_#BABECC,inset_-5px_-5px_10px_#FFF]'>Redux</div>
+                    <div className='py-1.5 px-3.5 rounded-2xl  shadow-[inset_2px_2px_5px_#BABECC,inset_-5px_-5px_10px_#FFF]'>API</div>
+                  </Flex>
+                  <h2 className='text-center pt-4.5 pb-2.5 text-[19px] font-bold'>Orebi - Ecommerce Website</h2>
+                  <p className='w-[85%] mx-auto text-center'>"A beautifull E-commerce Website called Orebi with react slider, Product API, Redux Functionality"</p>
+                  <Flex className={"gap-x-6 mt-12 justify-center"}>
+                    <div className='w-[60px] h-[60px]  flex justify-center items-center group shadow-[2px_2px_5px_#BABECC,-5px_-5px_10px_#FFF] rounded-full'>
+                      <FaArrowUpRightFromSquare className='group-hover:text-orange-700 duration-500 linear' />
+                    </div>
+                    <div className='w-[60px] h-[60px] flex justify-center items-center group  shadow-[2px_2px_5px_#BABECC,-5px_-5px_10px_#FFF] rounded-full'>
+                      <FaGithub className='group-hover:text-orange-700 duration-500 linear'/>
+                    </div>
+                  </Flex>
+              </div>
             </div>
-            <div className='w-[23%] relative group shadow-[6px_6px_10px_#1A1A1A,-6px_-6px_10px_#2A2A2A] h-[250px] border-b-2 overflow-hidden border-dotted border-b-orange-600 border-l-orange-600'>
-              <div className='w-full h-1/2 bg-orange-600 group-hover:bottom-0 duration-500 ease-in-out absolute -bottom-[50%]'></div>
+            <div className='w-[30%] h-[520px] rounded-2xl shadow-[inset_2px_2px_5px_#BABECC,inset_-5px_-5px_10px_#FFF]'>
+              <div className='w-full h-[210px] flex justify-center items-center overflow-hidden rounded-2xl shadow-[inset_2px_2px_5px_#BABECC,inset_-5px_-5px_10px_#FFF]'>
+                <img className='w-[95%] h-[95%] rounded-2xl ' src={projectThree}></img>
+              </div>
+              <div className=' '>
+                  <Flex className={"gap-x-2 gap-y-3 flex-wrap justify-center pt-4 " }>
+                    <div className='py-1.5 px-3.5 rounded-2xl shadow-[inset_2px_2px_5px_#BABECC,inset_-5px_-5px_10px_#FFF]'>HTML</div>
+                    <div className='py-1.5 px-3.5 rounded-2xl shadow-[inset_2px_2px_5px_#BABECC,inset_-5px_-5px_10px_#FFF]'>Tailwind CSS</div>
+                    <div className='py-1.5 px-3.5 rounded-2xl shadow-[inset_2px_2px_5px_#BABECC,inset_-5px_-5px_10px_#FFF]'>GSAP</div>
+                    <div className='py-1.5 px-3.5 rounded-2xl shadow-[inset_2px_2px_5px_#BABECC,inset_-5px_-5px_10px_#FFF]'>JavaScript</div>
+                    <div className='py-1.5 px-3.5 rounded-2xl shadow-[inset_2px_2px_5px_#BABECC,inset_-5px_-5px_10px_#FFF]'>Locomotive JS</div>
+                  </Flex>
+                  <h2 className='text-center pt-4.5 pb-2.5 text-[19px] font-bold'>ToGoodCo - Landing Page</h2>
+                  <p className='w-[85%] mx-auto text-center'>"A beautifull Website called ToGoodCo , full responsive and animated website with smooth scrolling effects"</p>
+                  <Flex className={"gap-x-6 justify-center"}>
+                    <div className='w-[60px] h-[60px] flex justify-center items-center group shadow-[2px_2px_5px_#BABECC,-5px_-5px_10px_#FFF] rounded-full'>
+                      <FaArrowUpRightFromSquare className='group-hover:text-orange-700 duration-500 linear' />
+                    </div>
+                    <div className='w-[60px] h-[60px] flex justify-center items-center group shadow-[2px_2px_5px_#BABECC,-5px_-5px_10px_#FFF] rounded-full'>
+                      <FaGithub className='group-hover:text-orange-700 duration-500 linear'/>
+                    </div>
+                  </Flex>
+              </div>
             </div>
-            <div className='w-[23%] relative group shadow-[6px_6px_10px_#1A1A1A,-6px_-6px_10px_#2A2A2A] h-[250px] border-b-2 overflow-hidden border-dotted border-b-orange-600 border-l-orange-600'>
-              <div className='w-full h-1/2 bg-orange-600 group-hover:bottom-0 duration-500 ease-in-out absolute -bottom-[50%]'></div>
-            </div>
+            
+          </Flex>
+          <Flex className={"justify-center mt-10"}>
+            <Button className={"py-3 px-7 rounded-[10px]"} btnText={"Check my Github"} />
           </Flex>
         </Container>
     </div>

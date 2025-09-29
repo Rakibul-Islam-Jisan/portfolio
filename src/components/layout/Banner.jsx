@@ -50,13 +50,22 @@ const Banner = () => {
     })
     return (
         <>
-            <div className='bg-[#1E1F22] ban sticky top-0 py-40 z-20 m-auto  h-screen'>
+            <div id='home' className=' bg-[#EBECF0] ban  py-40 z-20 m-auto  '>
                 <Container>
                     <div className='flex justify-between'>
                     <div className='w-[46%] flex justify-end'>
-                        <div className='w-[350px] h-[350px] overflow-hidden rounded-full '>
+
+                        <div className='w-[440px] h-[440px] rounded-full flex justify-center items-center  shadow-[inset_2px_2px_5px_#BABECC,inset_-5px_-5px_10px_#FFF]'>
+
+                    <div className='w-[410px] h-[410px] flex justify-center items-center rounded-full  shadow-[2px_2px_5px_#BABECC,-5px_-5px_10px_#FFF]'>
+                    <div className='w-[380px] flex justify-center items-center h-[380px] rounded-full  shadow-[2px_2px_5px_#BABECC,-5px_-5px_10px_#FFF]'>
+                        <div className='w-[350px] h-[350px]  overflow-hidden rounded-full '>
                             <img className='w-full me h-full' src={profile}></img>
                         </div>
+                        </div>
+                        </div>
+
+</div>
                     </div>
                     <div className='w-[46%]'>
                         <h2 className='text-orange-600 hi leading-8 font-bold text-[35px]'>Hi I'm</h2>
@@ -67,10 +76,10 @@ const Banner = () => {
                             <Button className={"py-3 px-8  rounded-[6px]"} btnText={"Download CV"} />
                         </Flex>
                         <Flex className={"gap-x-5 py-5"}>
-                            <IconBox><FaFacebook className='text-zinc-300'/></IconBox>
-                            <IconBox><FaGithub className='text-zinc-300'/></IconBox>
-                            <IconBox><FaYoutube className='text-zinc-300'/></IconBox>
-                            <IconBox><FaDribbble className='text-zinc-300'/></IconBox>
+                            <IconBox><FaFacebook className='text-zinc-700'/></IconBox>
+                            <IconBox><FaGithub className='text-zinc-700'/></IconBox>
+                            <IconBox><FaYoutube className='text-zinc-700'/></IconBox>
+                            <IconBox><FaDribbble className='text-zinc-700'/></IconBox>
                         </Flex>
                     </div>
                 </div>
