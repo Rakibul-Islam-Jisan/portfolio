@@ -16,7 +16,7 @@ const App = () => {
 
   return (
     <>
-    <Header/>
+    {/* <Header/> */}
     <Banner/>
     <About/>
     <Skills/>

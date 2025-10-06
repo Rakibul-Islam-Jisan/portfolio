@@ -15,7 +15,7 @@ const Footer = () => {
                             <IconBox><FaYoutube className='text-zinc-700'/></IconBox>
                             <IconBox><FaDribbble className='text-zinc-700'/></IconBox>
                         </Flex>
-                        <div  className='w-[60px] h-[60px] absolute right-10 bottom-14 rounded-full shadow-[2px_2px_5px_#BABECC,-5px_-5px_10px_#FFF] flex justify-center items-center '>
+                        <div  className='md:w-[60px] w-[35px] h-[35px] md:h-[60px] absolute md:right-10 right-3.5 bottom-5 md:bottom-14 rounded-full shadow-[2px_2px_5px_#BABECC,-5px_-5px_10px_#FFF] flex justify-center items-center '>
                           <a href='home' className='flex justify-center items-center'>
                             <FaArrowTurnUp/>
                           </a>

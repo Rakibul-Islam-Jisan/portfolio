@@ -19,7 +19,7 @@ const Projects = () => {
 
         <Container>
 
-          <Flex className={"gap-x-6 justify-center my-10"}>
+          <Flex className={"gap-x-6 justify-center md:gap-0 gap-3.5 md:flex-nowrap flex-wrap my-10"}>
             <div className='py-1.5 px-3.5 rounded-2xl  shadow-[2px_2px_5px_#BABECC,-5px_-5px_10px_#FFF] active:bg-purple-900 active:text-white'>Landing Page</div>
             <div className='py-1.5 px-3.5 rounded-2xl  shadow-[2px_2px_5px_#BABECC,-5px_-5px_10px_#FFF] active:bg-purple-900 active:text-white'>E-commerce</div>
             <div className='py-1.5 px-3.5 rounded-2xl  shadow-[2px_2px_5px_#BABECC,-5px_-5px_10px_#FFF] active:bg-purple-900 active:text-white'>Portfolio</div>
@@ -27,8 +27,8 @@ const Projects = () => {
           </Flex>
 
 
-          <Flex className={"justify-between"}>
-            <div className='w-[30%] h-[520px] rounded-2xl shadow-[inset_2px_2px_5px_#BABECC,inset_-5px_-5px_10px_#FFF]'>
+          <Flex className={"md:flex-row flex-col md:gap-0 gap-7 justify-between"}>
+            <div className=' w-[90%] md:w-[30%] h-[520px] rounded-2xl shadow-[inset_2px_2px_5px_#BABECC,inset_-5px_-5px_10px_#FFF]'>
               <div className='w-full h-[210px] flex justify-center items-center overflow-hidden rounded-2xl  shadow-[inset_2px_2px_5px_#BABECC,inset_-5px_-5px_10px_#FFF]'>
                 <img className='w-[95%] h-[95%] rounded-2xl ' src={projectOne}></img>
               </div>
@@ -51,7 +51,7 @@ const Projects = () => {
                   </Flex>
               </div>
             </div>
-            <div className='w-[30%] h-[520px] rounded-2xl  shadow-[inset_2px_2px_5px_#BABECC,inset_-5px_-5px_10px_#FFF]'>
+            <div className=' w-[90%] md:w-[30%] h-[520px] rounded-2xl  shadow-[inset_2px_2px_5px_#BABECC,inset_-5px_-5px_10px_#FFF]'>
               <div className='w-full h-[210px] flex justify-center items-center overflow-hidden rounded-2xl   shadow-[inset_2px_2px_5px_#BABECC,inset_-5px_-5px_10px_#FFF]'>
                 <img className='w-[95%] h-[95%] rounded-2xl ' src={projectTwo}></img>
               </div>
@@ -74,7 +74,7 @@ const Projects = () => {
                   </Flex>
               </div>
             </div>
-            <div className='w-[30%] h-[520px] rounded-2xl shadow-[inset_2px_2px_5px_#BABECC,inset_-5px_-5px_10px_#FFF]'>
+            <div className='w-[90%] md:w-[30%] h-[520px] rounded-2xl shadow-[inset_2px_2px_5px_#BABECC,inset_-5px_-5px_10px_#FFF]'>
               <div className='w-full h-[210px] flex justify-center items-center overflow-hidden rounded-2xl shadow-[inset_2px_2px_5px_#BABECC,inset_-5px_-5px_10px_#FFF]'>
                 <img className='w-[95%] h-[95%] rounded-2xl ' src={projectThree}></img>
               </div>
