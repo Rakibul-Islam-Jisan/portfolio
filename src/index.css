@@ -1,8 +1,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Antonio:wght@100..700&display=swap');
-@import "tailwindcss";
+@import 'tailwindcss';
 
-body{
-  font-family: "Antonio", sans-serif;
+body {
+  font-family: 'Antonio', sans-serif;
 }
 
 @font-face {
@@ -18,7 +18,6 @@ body{
   font-style: normal;
 }
 
-
-body{
-    background: #ecf0f3;
+body {
+  background: #ecf0f3;
 }
